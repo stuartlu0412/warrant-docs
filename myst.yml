@@ -1,0 +1,15 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 54ebf533-63ef-4eb9-8373-343fe68cec3f
+  # title:
+  # description:
+  # keywords: []
+  # authors: []
+  github: https://github.com/stuartlu0412/warrant-docs
+  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
